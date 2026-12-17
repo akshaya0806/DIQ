@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DefectIQ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<aside class="side">
+  <a class="brand" href="#/dashboard">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><g fill="#8FB8FF"><rect x="2" y="2" width="12" height="12" rx="2"/><rect x="18" y="2" width="12" height="12" rx="2" opacity=".45"/><rect x="2" y="18" width="12" height="12" rx="2" opacity=".45"/></g><rect x="18" y="18" width="12" height="12" rx="2" fill="#FF9F1C"/></svg>
+    <span>DefectIQ</span>
+  </a>
+  <p class="menu-title">Main menu</p>
+  <nav id="nav"></nav>
+  <div class="side-foot" id="sidefoot"></div>
+</aside>
+<main id="view" tabindex="-1"></main>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
